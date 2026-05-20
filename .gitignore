@@ -1,0 +1,13 @@
+# Ignore secrets and credentials
+*.env
+client_secrets.json
+token.json
+credentials.json
+
+# OS files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
